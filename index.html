@@ -11,16 +11,16 @@
           content="EMO: Emote Portrait Alive - Generating Expressive Portrait Videos with Audio2Video Diffusion Model under Weak Conditions"/>
     <meta property="og:url" content="URL OF THE WEBSITE"/>
     <!-- Path to banner image, should be in the path listed below. Optimal dimenssions are 1200X630-->
-    <meta property="og:image" content="static/image/video_t1.png"/>
-    <meta property="og:image:width" content="2412"/>
-    <meta property="og:image:height" content="1394"/>
+    <meta property="og:image" content="content/images/audrey-portrait.jpg"/>
+    <meta property="og:image:width" content="960"/>
+    <meta property="og:image:height" content="540"/>
 
 
     <meta name="twitter:title" content="EMO">
     <meta name="twitter:description"
           content="EMO: Emote Portrait Alive - Generating Expressive Portrait Videos with Audio2Video Diffusion Model under Weak Conditions">
     <!-- Path to banner image, should be in the path listed below. Optimal dimenssions are 1200X600-->
-    <meta name="twitter:image" content="static/images/video_t1.png">
+    <meta name="twitter:image" content="content/images/audrey-portrait.jpg">
     <meta name="twitter:card" content="summary_large_image">
     <!-- Keywords for your paper to be indexed by-->
     <meta name="keywords" content="Image-to-Video">
@@ -154,7 +154,7 @@
 
 
             <div class="column">
-                <video class="video-player" poster="" id="tree1" controls>
+                <video class="video-player" poster="content/images/audrey-portrait.jpg" id="tree1" controls>
                     <source src="content/video/赫本16_9.mp4" type="video/mp4">
                 </video>
                 <div class="content has-text-justified">
@@ -166,7 +166,7 @@
                 </div>
             </div>
             <div class="column">
-                <video class="video-player" poster="" id="tree2" controls>
+                <video class="video-player" poster="content/images/sora-portrait.jpg" id="tree2" controls>
                     <source src="content/video/16比9视频结果/talk_sora.mp4" type="video/mp4">
                 </video>
                 <div class="content has-text-justified">
@@ -183,6 +183,36 @@
 
 <!-- End teaser video -->
 
+<section class="section portrait-gallery" aria-labelledby="portrait-gallery-title">
+    <div class="container is-max-desktop">
+        <div class="portrait-gallery-heading">
+            <div>
+                <p class="portrait-gallery-eyebrow">A glimpse of EMO</p>
+                <h2 class="title is-3" id="portrait-gallery-title">Portraits brought to life</h2>
+            </div>
+            <p>From a single reference image to expressive talking and singing portraits.</p>
+        </div>
+        <div class="portrait-gallery-grid">
+            <figure>
+                <img src="content/images/audrey-portrait.jpg" alt="Reference portrait and generated expression of Audrey Hepburn" loading="lazy" width="960" height="540">
+                <figcaption>Expressive singing</figcaption>
+            </figure>
+            <figure>
+                <img src="content/images/sora-portrait.jpg" alt="Reference and generated portraits of a woman wearing sunglasses" loading="lazy" width="960" height="540">
+                <figcaption>Natural conversation</figcaption>
+            </figure>
+            <figure>
+                <img src="content/images/mona-lisa-portrait.jpg" alt="Reference and generated portraits inspired by the Mona Lisa" loading="lazy" width="960" height="540">
+                <figcaption>Art in motion</figcaption>
+            </figure>
+            <figure>
+                <img src="content/images/melody-portrait.jpg" alt="Reference and generated portraits of a silver-haired singer" loading="lazy" width="960" height="540">
+                <figcaption>Dynamic expressions</figcaption>
+            </figure>
+        </div>
+    </div>
+</section>
+
 <!-- Paper abstract -->
 <section class="section hero is-light">
     <div class="container is-max-desktop">
@@ -190,7 +220,7 @@
             <div class="column is-four-fifths">
                 <h2 class="title is-3">Abstract</h2>
                 <div style="display: flex; justify-content: center; align-items: center;">
-                    <img src="content/images/framework/intro.png" alt="MY ALT TEXT" style="width: 80%; height: 80%;"/>
+                    <img src="content/images/framework/intro.png" alt="Overview of EMO's audio-driven portrait animation" style="width: 80%; height: 80%;"/>
                 </div>
                 <div class="content has-text-justified">
                     <p style="font-size: 1.2em;">
@@ -214,7 +244,7 @@
         <div class="container is-max-desktop">
             <h2 class="title is-2">Method</h2>
             <div style="display: flex; justify-content: center; align-items: center;">
-                <img src="content/images/framework/pipeline.png" alt="MY ALT TEXT" style="width: 70%; height: 70%;"/>
+                <img src="content/images/framework/pipeline.png" alt="Diagram of the EMO portrait video generation pipeline" style="width: 70%; height: 70%;"/>
             </div>
             <div class="item">
                 <h2 class="content has-text-justified">
